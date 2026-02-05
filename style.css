@@ -1,0 +1,131 @@
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(243, 74, 74, 0.07);
+    top: 0%;
+    left: 0%;
+
+}
+.one{
+    position: absolute;
+    top: 3%;
+    left: 3%;
+    width: 5%;
+    height: 4%;
+}
+.input1{
+    position: absolute;
+    top: 3%;
+    left: 11%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: black;
+    text-decoration: none;
+
+}
+.input2{
+    position: absolute;
+    top: 3%;
+    left: 17%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: black;
+    text-decoration: none;
+
+
+}
+.input3{
+    position: absolute;
+    top: 3%;
+    left: 23%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: black;
+    text-decoration: none;
+
+}
+.input4{
+    position: absolute;
+    top: 3%;
+    left: 30%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: black;
+    text-decoration: none;
+
+}
+.input5{
+    position: absolute;
+    top: 3%;
+    left: 88%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: white;
+    padding: 8px 22px;
+    background-color: rgb(228, 19, 19);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 3px;
+
+}
+.input6{
+    position: absolute;
+    top: 28%;
+    left: 12%;
+    font-size: 70px;
+    font-family: 'Gill Sans', sans-serif;
+    color: rgba(85, 9, 9);
+
+}
+.input7{
+    position: absolute;
+    top: 75%;
+    left: 12%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: rgb(34, 32, 32);
+
+}
+.input8{
+    position: absolute;
+    top: 88%;
+    left: 12%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: white;
+    background-color: rgb(228, 19, 19);
+    padding: 8px 22px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 3px;
+
+}
+.input9{
+    position: absolute;
+    top: 89%;
+    left: 28%;
+    font-size: 13px;
+    font-family: 'Gill Sans', sans-serif;
+    color: rgb(228, 19, 19);
+    text-decoration: none;
+
+}
+#child{
+    position: fixed;
+    width: 50%;
+    height: 90%;
+    top: 5%;
+    left: 40%;
+    background-color: rgba(255, 255, 255, 0);
+
+}
+.two{
+    position: absolute;
+    width: 90%;
+    height: 105%;
+    top: 15%;
+    left: 5%%;
+}
